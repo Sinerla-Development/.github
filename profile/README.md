@@ -16,7 +16,7 @@ Welcome to the official GitHub organization for **Sinerla Development**. We focu
 
 Explore our repositories below! We are constantly building and refining tools to make life more automated and connected.
 * [Whiteout](https://github.com/Sinerla-Development/Whiteout): an open source save editor for The Long Dark, for Windows and macOS. In development, with the first release expected by the end of November.
-* [sonos-connect-amp-gen-1-airplay-bridge](https://github.com/Sinerla-Development/sonos-connect-amp-gen-1-airplay-bridge)
+* [Pitlane](https://github.com/Sinerla-Development/Pitlane): an open source desktop app that brings every git project on your machine into one place and handles the day-to-day work, from the first commit to the release.
 
 ---
 

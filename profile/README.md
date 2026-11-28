@@ -1,4 +1,6 @@
-# Sinerla Development
+![sinerla development text](images/sinerla-development-text.png)
+
+---
 
 Welcome to the official GitHub organization for **Sinerla Development**. We focus on building smart, efficient, and innovative software solutions, bridging the gap between hardware and code.
 
@@ -15,7 +17,7 @@ Welcome to the official GitHub organization for **Sinerla Development**. We focu
 ## 🚀 Active Projects
 
 Explore our repositories below! We are constantly building and refining tools to make life more automated and connected.
-* [Whiteout](https://github.com/Sinerla-Development/Whiteout): an open source save editor for The Long Dark, for Windows and macOS. In development, with the first release expected by the end of November.
+* [Whiteout](https://github.com/Sinerla-Development/Whiteout): an open source save editor for The Long Dark, for Windows and macOS.
 * [Pitlane](https://github.com/Sinerla-Development/Pitlane): an open source desktop app that brings every git project on your machine into one place and handles the day-to-day work, from the first commit to the release.
 
 ---
